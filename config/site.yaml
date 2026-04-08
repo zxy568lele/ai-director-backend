@@ -1,0 +1,106 @@
+# 站点配置模板
+# 复制此文件为 site.yaml 并修改
+
+# ==================== 基础信息 ====================
+site:
+  name: "AI Director"
+  title: "AI Director - AI 短剧制作平台"
+  description: "从故事到成片，AI 全流程短剧制作平台"
+  url: "http://localhost:3000"
+  keywords: "AI短剧,AI漫剧,剧本生成,AI视频,智能剪辑"
+  author: "AI Director Team"
+  language: "zh-CN"
+
+# ==================== 品牌配置 ====================
+branding:
+  logo: "/logo.png"
+  favicon: "/favicon.ico"
+  og_image: "/og-image.png"
+  
+  # 主色调
+  primary_color: "#F59E0B"      # 黄橙色
+  secondary_color: "#D97706"   # 深橙色
+  
+  # 暗色主题
+  dark:
+    background: "#0A0A0A"
+    foreground: "#EDEDED"
+    card: "#1A1A1A"
+    border: "#2A2A2A"
+  
+  # 亮色主题
+  light:
+    background: "#FFFFFF"
+    foreground: "#171717"
+    card: "#F5F5F5"
+    border: "#E5E5E5"
+
+# ==================== 导航配置 ====================
+navigation:
+  header:
+    - name: "项目"
+      path: "/project"
+    - name: "设置"
+      path: "/settings"
+  
+  sidebar:
+    - name: "概览"
+      icon: "Home"
+      path: "/project/[id]"
+    - name: "角色"
+      icon: "Users"
+      path: "/project/[id]/characters"
+    - name: "场景"
+      icon: "MapPin"
+      path: "/project/[id]/scenes"
+    - name: "道具"
+      icon: "Package"
+      path: "/project/[id]/props"
+    - name: "世界观"
+      icon: "Globe"
+      path: "/project/[id]/worldview"
+
+# ==================== 页脚配置 ====================
+footer:
+  company: "AI Director Team"
+  email: "contact@example.com"
+  copyright: "© 2024 AI Director. All rights reserved."
+  
+  links:
+    - name: "使用条款"
+      url: "/terms"
+    - name: "隐私政策"
+      url: "/privacy"
+    - name: "联系我们"
+      url: "mailto:contact@example.com"
+
+# ==================== 社交链接 ====================
+social:
+  wechat_qr: "/images/qrcode.jpg"
+  weibo: ""
+  github: "https://github.com/your-repo"
+  discord: ""
+
+# ==================== 功能开关 ====================
+features:
+  script_generation: true      # 剧本生成
+  character_design: true        # 角色定妆
+  scene_design: true           # 场景设计
+  shot_production: true        # 镜头制作
+  video_generation: true       # 视频生成
+  voice_generation: true       # 配音生成
+  timeline_editor: true        # 时间线编辑
+  export: true                 # 导出功能
+  
+  # 高级功能
+  nine_grid: true              # 九宫格分镜
+  wardrobe: true               # 衣橱系统
+  asset_library: true          # 资产库
+
+# ==================== 限制配置 ====================
+limits:
+  max_projects: 100            # 最大项目数
+  max_episodes_per_project: 50 # 每个项目最大集数
+  max_scenes_per_episode: 100  # 每集最大分镜数
+  max_characters_per_project: 50
+  max_file_size_mb: 100        # 上传文件大小限制

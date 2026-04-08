@@ -1,0 +1,10 @@
+{
+  "chat_model": "gpt-4o",
+  "image_model": "jimeng",
+  "video_model": "kling",
+  "voice_model": "aliyun-tts",
+  "language": "zh-CN",
+  "default_style": "漫画",
+  "default_scene_count": 8,
+  "default_episode_duration": 3
+}
